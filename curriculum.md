@@ -37,5 +37,12 @@ The existing cumulative-distance notebook is an additional set of worked example
 
 - [Week 0 lesson](./week%200/lesson.md), [practice notebook](./week%200/python_basics_practice.ipynb), and [problem set](./week%200/problem_set.ipynb)
 - [Week 1 lesson](./week%201/lesson.md), [problem set](./week%201/problem_set.ipynb), and [worked cumulative-distance examples](./week%201/cumulative_distance_problem.ipynb)
-
-Weeks 2–10 are the planned progression; their lesson and problem-set files can be created as the course advances.
+- [Week 2 lesson](./week%202/lesson.md) and [problem set](./week%202/problem_set.ipynb)
+- [Week 3 lesson](./week%203/lesson.md) and [problem set](./week%203/problem_set.ipynb)
+- [Week 4 lesson](./week%204/lesson.md) and [problem set](./week%204/problem_set.ipynb)
+- [Week 5 lesson](./week%205/lesson.md) and [problem set](./week%205/problem_set.ipynb)
+- [Week 6 lesson](./week%206/lesson.md) and [problem set](./week%206/problem_set.ipynb)
+- [Week 7 lesson](./week%207/lesson.md) and [problem set](./week%207/problem_set.ipynb)
+- [Week 8 lesson](./week%208/lesson.md) and [problem set](./week%208/problem_set.ipynb)
+- [Week 9 lesson](./week%209/lesson.md) and [problem set](./week%209/problem_set.ipynb)
+- [Week 10 lesson](./week%2010/lesson.md) and [capstone](./week%2010/problem_set.ipynb)
